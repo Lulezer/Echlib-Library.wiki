@@ -103,3 +103,4 @@ This will: ✅ Draw different shapes with and without transparency.
 ✅ Load and render a texture.
 ✅ Keep everything inside a game loop.
 
+- [Input](input)

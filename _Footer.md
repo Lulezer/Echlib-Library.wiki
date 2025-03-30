@@ -8,3 +8,6 @@ Echlib is a C/C++ game development library aimed at simplifying game creation wh
 ## Wiki Navigation:
 - [Home](Home)
 - [Features](Features)
+- [Installation](Installation)
+- [Setting-up-a-project](setting-up-a-project)
+

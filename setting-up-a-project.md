@@ -33,10 +33,11 @@ Create the following folder structure inside your project directory:
     /build    (Generated object files, executables, etc.)
     CMakeLists.txt  (CMake build configuration)
    
-
-
-You dont have to use Cmake but it is Very Usefull
 `
+
+You don't have to use CMake, but it is very useful.
+
+```cmake
 cmake_minimum_required(VERSION 3.10)
 project(MyGame)
 
@@ -52,20 +53,17 @@ target_sources(MyGame PRIVATE
     lib/echlib/echlib.cpp
     lib/echlib/raudio.cpp
 )
-
-`
-
 With this configuration:
-
+```
 1. The header files are included from include/echlib/.
 
 2. The Echlib source files are included directly from lib/echlib/.
 
 3. Echlib will be compiled as part of your project.
 
-
 Short Example:
-`
+```
+
 #include <echlib.h> // include echlib
 
 int main()
@@ -89,7 +87,7 @@ int main()
 	return 0;
 
 }
-`
+```
 
 We will go more in depth in the code later but for now paste this example to see if you linked echlib correctly
 

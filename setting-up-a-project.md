@@ -32,28 +32,22 @@ Create the following folder structure inside your project directory:
     /assets   (Textures, audio files, etc.)
     /build    (Generated object files, executables, etc.)
     CMakeLists.txt  (CMake build configuration)
-   ` 
+   
 
 
 You dont have to use Cmake but it is Very Usefull
-
-
-CmakeLists.txt:
-`cmake_minimum_required(VERSION 3.10)
+`
+cmake_minimum_required(VERSION 3.10)
 project(MyGame)
 
 set(CMAKE_CXX_STANDARD 17)
 
-# Set the location of the include folder (where echlib headers are)
 include_directories(include)
 
-# Add source files
 add_executable(MyGame src/main.cpp src/game.cpp)
 
-# Add Echlib source files (since it's not a precompiled library)
 add_subdirectory(lib/echlib)
 
-# Link the source files directly
 target_sources(MyGame PRIVATE
     lib/echlib/echlib.cpp
     lib/echlib/raudio.cpp

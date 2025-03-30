@@ -89,7 +89,5 @@ int main() {
 This example creates a simple window and keeps it open until you close it. Now that you know how to create a window, you can start building more features into your game! 🎮
 
 next: 
-- [Drawing Shapes and Textures in Echlib
-](Drawing Shapes and Textures in Echlib
-)
+- [Drawing-Shapes-and-Textures](drawing-shapes-and-textures)
 

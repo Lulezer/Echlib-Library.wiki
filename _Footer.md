@@ -19,3 +19,21 @@ Echlib is a C/C++ game development library aimed at simplifying game creation wh
 - File I/O System
 
 - Easy-to-Use API
+
+🚧 Planned Features
+
+- Scene Management System
+
+- Text UI System
+
+- Particle System
+
+- Script Integration & Event Handling
+
+- Networking Support
+
+- AI and Pathfinding
+
+- Cross-Platform Compatibility
+
+For more details, visit the #wiki Feature List.

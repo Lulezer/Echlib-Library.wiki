@@ -1,7 +1,7 @@
 # Features
 
 ## ✅ Features
-- **Rendering System** (Textures, Shapes, Colors)
+- **Rendering System** (Textures, Shapes, Colors, transparency)
 - **Audio System** (Sound and Music Support)
 - **Keyboard & Mouse Input Handling**
 - **2D Camera System**

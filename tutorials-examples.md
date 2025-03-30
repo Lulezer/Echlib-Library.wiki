@@ -88,3 +88,6 @@ int main() {
 
 This example creates a simple window and keeps it open until you close it. Now that you know how to create a window, you can start building more features into your game! 🎮
 
+next: 
+- [Tutorials-Drawing](tutorials-drawing)
+

@@ -1,4 +1,4 @@
-Welcome to the Echlib Wiki, the official documentation for the Echlib Game Development Library!
+## Welcome to the Echlib Wiki, the official documentation for the Echlib Game Development Library!
 
 📌 About Echlib
 

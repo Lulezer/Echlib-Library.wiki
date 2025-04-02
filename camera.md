@@ -98,4 +98,4 @@ This example demonstrates how to:
 - Keep the **camera centered** on the player
 - Apply **zoom effects** without distorting the player size
 
-
+- [Collision](collision)

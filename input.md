@@ -87,5 +87,7 @@ int main() {
 ```
 This example: ✅ Moves a rectangle with arrow keys.
 
+- [Audio](audio)
+
 
 Now you know how to handle input in Echlib! 🚀

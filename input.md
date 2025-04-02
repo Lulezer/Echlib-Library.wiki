@@ -1,4 +1,4 @@
-Handling Input in Echlib 🎮
+### Handling Input in Echlib 🎮
 To make your game interactive, you need to handle keyboard and mouse input. Echlib provides functions to detect key presses, mouse clicks, and more.
 
 1. Checking for Key Presses
@@ -7,7 +7,7 @@ To check if a key is pressed, use:
 ``IsKeyPressed()```
  
 ```
-if (ech::IsKeyHeld(ech::KEY_W)) {
+if (ech::IsKeyPressedech::KEY_W)) {
     // Move up
 }
 ```
@@ -15,14 +15,6 @@ if (ech::IsKeyHeld(ech::KEY_W)) {
 Note
 ech::IsKeyHeld returns true only while the key is held down.
 
-If you only want to check when the key is first pressed, use:
-
-
-```
-if (ech::IsKeyHeld(ech::KEY_SPACE)) {
-    // Jump
-}
-```
 ```
 IsKeyHeld→ Runs as long as the key is held.
 
@@ -50,7 +42,9 @@ ech::MOUSE_MIDDLE_BUTTON
 To get the mouse cursor's position:
 
 ```ech::Vector2 mousePos = ech::GetMousePosition();```
-You can then access:
+You can then access it by:
+
+mousePos.x And mousePos.y
 
 
 5. Full Example: Basic Movement

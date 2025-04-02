@@ -92,6 +92,6 @@ int main() {
 
 ```
 This example: ✅ Moves a rectangle with arrow keys.
-✅ Shows real-time mouse position on the screen.
+
 
 Now you know how to handle input in Echlib! 🚀

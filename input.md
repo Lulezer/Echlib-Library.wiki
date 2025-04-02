@@ -7,7 +7,7 @@ To check if a key is pressed, use:
 ``IsKeyPressed()```
  
 ```
-if (ech::IsKeyPressedech::KEY_W)) {
+if (ech::IsKeyPressed(ech::KEY_W)) {
     // Move up
 }
 ```

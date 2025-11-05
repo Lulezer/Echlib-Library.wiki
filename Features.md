@@ -6,10 +6,11 @@
 - **Collision System** (Basic Collision Detection and Handling)
 - **File I/O System**
 - **Easy-to-Use API**
+- **Text UI System**
+
 
 ## 🚧 Planned Features
 - **Scene Management System**
-- **Text UI System**
 - **Particle System**
 - **Script Integration & Event Handling**
 - **Networking Support**

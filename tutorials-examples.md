@@ -22,7 +22,7 @@ Now that we have the window, it’s important to set a target frame rate. Why? I
 
 To avoid this, we use the ```SetTargetFps```function. Let’s set the FPS to 60 for smooth gameplay. Here's how:
 
-```ech::SetTargetFps(60);```
+```ech::SetFpsLimit(60);```
 This ensures that your game will run at a constant 60 frames per second, regardless of the device it is running on.
 
 4. Main Game Loop

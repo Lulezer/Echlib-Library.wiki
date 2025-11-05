@@ -72,7 +72,7 @@ int main()
 	int windowHeight = 360; // Define a height for the window
 
 	ech::MakeWindow(WindowWidth, windowHeight, "Window example with echlib"); // Create the window
-	ech::SetTargetFps(60); // You dont have to put this for the window to work but you should so that the game always run at 60fps.
+	ech::SetFpsLimit(60); // You dont have to put this for the window to work but you should so that the game always run at 60fps.
 
 	while (!ech::WindowShouldClose())
 	{
@@ -84,6 +84,7 @@ int main()
 	}
 
 	ech::CloseWindow(); // Close Window
+	ech::ApplyFpsLimit(ech::GetDeltaTime());
 	return 0;
 
 }

@@ -8,8 +8,10 @@ then when you wanna draw the text you must add "" font.Draw("text", posX, PosY, 
 
 and thats it.
 
-example
+example:
 
+
+```cpp
 #include <echlib.hpp>
 
 
@@ -37,5 +39,6 @@ int main() {
 	ech::ApplyFpsLimit(ech::GetDeltaTime());
 	return 0;
 }
+```
 
                                                                         

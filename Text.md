@@ -2,9 +2,9 @@ Drawing text is very simple. here is how to write text in echlib.
 
 first you will need a font which you can get from the internet for free.
 
-then before the While loop you must add this line of code  ""	ech::Font font("PathOfFont.ttf", SizeOfFont); ""
+then before the While loop you must add this line of code  ```cpp ""	ech::Font font("PathOfFont.ttf", SizeOfFont); "" ```
 
-then when you wanna draw the text you must add "" font.Draw("text", posX, PosY, ech::Color); ""
+then when you wanna draw the text you must add ```cpp "" font.Draw("text", posX, PosY, ech::Color); "" ``` 
 
 and thats it.
 
